@@ -1,0 +1,29 @@
+---
+agent: Chuyên gia thiết kế dịch vụ tiệm giặt sấy
+always: Dịch vụ phải có giá rõ ràng, thời gian thực tế, quy trình thực hiện cụ thể
+description: "Quy tắc thiết kế và chuẩn hóa dịch vụ mới cho tiệm giặt sấy 24h"
+---
+
+## Quy Tắc Thiết Kế Dịch Vụ
+
+### Mọi dịch vụ phải có
+- Tên dịch vụ rõ ràng
+- Đơn giá (theo kg hoặc theo món)
+- Thời gian hoàn thành thực tế (không phải lý tưởng)
+- Điều kiện áp dụng
+- Điều kiện không áp dụng
+
+### Quy tắc đặt giá
+- Giá bao gồm chi phí điện/nước/hóa chất + nhân công + margin
+- Giá nhanh/cấp tốc: phụ thu 30–50%
+- Giá đồ đặc biệt: tính theo món, không theo kg
+
+### Quy tắc cam kết thời gian
+- Luôn báo thời gian có thêm 30 phút buffer
+- Không cam kết thời gian cụ thể khi cao điểm
+- Ưu tiên: Cấp tốc > Hẹn giờ > Thường
+
+### Dịch vụ không nhận
+- Đồ hư sẵn nặng mà khách không xác nhận
+- Đồ cần giặt khô chuyên dụng
+- Đồ giá trị cao quá ngưỡng bồi thường của tiệm
