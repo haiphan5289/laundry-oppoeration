@@ -32,3 +32,29 @@ LOẠI THIẾT KẾ: [Bảng giá/Biển hiệu/Phiếu/Sơ đồ]
 THÔNG TIN CẦN HIỂN THỊ: [Nội dung]
 KÍCH THƯỚC: [Nếu biết]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+LOẠI THIẾT KẾ: Biển hiệu quy trình tự phục vụ
+THÔNG TIN CẦN HIỂN THỊ: 5 bước tự giặt đồ tại tiệm
+KÍCH THƯỚC: A3, treo cạnh máy giặt
+```
+
+**Output layout**:
+```
+┌──────────────────────────────────────┐
+│   HƯỚNG DẪN TỰ GIẶT ĐỒ              │ ← Header xanh dương
+│   Tiệm Giặt Sấy 24h                 │
+├──────────────────────────────────────┤
+│  1️⃣  Cân đồ tại quầy nhận            │
+│  2️⃣  Chọn máy trống, gắn tag mã đơn  │
+│  3️⃣  Chọn chương trình đúng loại vải │
+│  4️⃣  Đổ bột giặt (xem hướng dẫn)     │
+│  5️⃣  Lấy đồ ngay khi máy báo xong    │
+├──────────────────────────────────────┤
+│  ❓ Cần hỗ trợ: gọi NV tại quầy      │ ← Footer
+└──────────────────────────────────────┘
+```
+Font số thứ tự: 48pt. Font nội dung: 28pt. In trên nền trắng, khung xanh dương.

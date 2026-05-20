@@ -24,3 +24,23 @@ description: "Quy tắc thiết lập và theo dõi KPI vận hành cho tiệm g
 - KPI phải có số cụ thể, không mơ hồ
 - Nhân viên phải biết KPI của mình
 - Khen thưởng gắn liền với KPI đạt
+
+## Ví dụ
+
+**Input**: Thiết lập KPI cho tháng 5/2026.
+
+**KPI đúng quy tắc** (có số cụ thể, đo được):
+- ✅ On-time rate ≥ 90% mỗi ca
+- ✅ Tỷ lệ khiếu nại ≤ 2% (không quá 3 đơn/150 đơn)
+- ✅ Hiệu suất máy ≥ 70% giờ ca
+- ✅ Doanh thu tháng ≥ 45 triệu đ
+
+**KPI sai** (mơ hồ, không đo được):
+- ❌ "Phục vụ khách tốt hơn"
+- ❌ "Giảm sự cố"
+- ❌ "Nâng cao chất lượng"
+
+**Báo cáo KPI cuối tuần** (áp dụng tần suất hàng tuần):
+```
+Tuần 17 (21–27/04): On-time 91% ✅ | Khiếu nại 1.3% ✅ | Máy 74% ✅ | DT 11.2tr ✅
+```

@@ -52,3 +52,25 @@ effort: medium
 - [ ] Bảng giá đã cập nhật
 - [ ] Thiết bị/nguyên liệu đủ
 - [ ] Kịch bản xử lý sự cố đã có
+
+## Ví dụ
+
+**Quy trình mới cần test**: Nhận đồ qua shipper (khách không đến trực tiếp)
+
+**Bước 1 — Chạy thử nội bộ** (22/04/2026, NV: Minh):
+
+Giả lập đơn: Minh đóng vai shipper mang túi đồ đến, NV Lan đóng vai nhân viên tiếp nhận.
+
+Phát hiện:
+- Bước "ghi địa chỉ giao lại" mất 5 phút vì không có trường trên phiếu hiện tại
+- Bước "thu cọc" — shipper không biết cách xác nhận → cần quy định cụ thể
+
+**Bước 2 — Điểm nghẽn**:
+- Phiếu nhận đồ thiếu ô địa chỉ giao lại và giờ hẹn giao
+- Chưa có quy định ai giữ tiền cọc khi nhận qua shipper
+
+**Bước 3 — Điều chỉnh trước khi chạy thử khách thật**:
+- Cập nhật phiếu: thêm ô "Địa chỉ giao" + "Giờ hẹn giao"
+- Bổ sung SOP: cọc thu qua chuyển khoản trước, không dùng tiền mặt qua shipper
+
+**Bước 4 — Kết luận**: Quy trình đạt sau 2 điều chỉnh. Chạy thử 3 đơn thật từ ngày 24/04/2026, theo dõi 1 tuần.

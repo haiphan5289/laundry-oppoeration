@@ -5,6 +5,12 @@ model: sonnet
 effort: low
 ---
 
+## Input
+
+```
+CÂU HỎI: [Câu hỏi hoặc tình huống cần tra cứu context tiệm]
+```
+
 # Context Vận Hành Tiệm Giặt Sấy 24h
 
 ## Thông tin tiệm
@@ -54,3 +60,20 @@ effort: low
 - Đồ bị hư do tiệm: bồi thường theo giá trị thực tế
 - Đồ mất: bồi thường theo thỏa thuận với quản lý
 - Không nhận bồi thường nếu khách không ghi nhận tình trạng ban đầu
+
+## Ví dụ
+
+**Tình huống 1**: Khách hỏi "5h sáng có nhân viên không?"
+
+Tra context → Ca đêm 22h–6h vẫn còn nhân viên đến 6h.
+Trả lời: "Dạ tiệm mình mở 24/7, anh/chị đến 5h vẫn có nhân viên tiếp nhận ạ."
+
+**Tình huống 2**: Nhân viên mới hỏi "Ca tối mình một mình vận hành mấy máy được?"
+
+Tra context → 4 máy giặt + 3 máy sấy, ca tối 1–2 người.
+Trả lời: "Ca tối thường 1–2 người, tổng có 4 máy giặt và 3 máy sấy. Không nhồi quá 80% công suất/máy, tức mỗi máy tối đa 8kg. Tối đa chạy song song 4 mẻ giặt + 3 mẻ sấy cùng lúc."
+
+**Tình huống 3**: Khách hỏi giá
+
+Tra context → bảng giá để trống, cần cập nhật giá thực tế.
+Thông báo: "Cần điền giá thực tế vào bảng giá trong file context trước khi báo khách."

@@ -33,3 +33,32 @@ Trước khi thay đổi bất kỳ quy trình/thiết bị nào, phân tích t�
 THAY ĐỔI: [Mô tả thay đổi]
 PHẠM VI: [Ca/Dịch vụ/Toàn tiệm]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+THAY ĐỔI: Thêm dịch vụ giao nhận tận nơi
+PHẠM VI: Toàn tiệm
+```
+
+**Phân tích tác động**:
+
+Đến nhân viên:
+- [x] Cần đào tạo cách ghi phiếu giao nhận (địa chỉ, giờ hẹn)
+- [x] Ca sáng bị ảnh hưởng nhiều nhất (giờ cao điểm nhận shipper)
+- [x] Cần 1 NV có xe máy và kỹ năng giao tiếp
+
+Đến khách hàng:
+- [x] Thêm dịch vụ mới → cần thông báo qua Zalo/Facebook
+- [x] Giá thay đổi (thêm phí ship) → cập nhật bảng giá
+- [ ] Giờ hoạt động không đổi
+
+Đến tài liệu:
+- [x] SOP nhận đồ cần bổ sung bước giao nhận
+- [x] Phiếu nhận đồ cần thêm trường địa chỉ
+- [x] Bảng giá cần thêm phí ship
+
+Đến thiết bị:
+- [x] Cần túi vải đựng đồ kín cho giao nhận
+- [ ] Không cần thêm máy móc

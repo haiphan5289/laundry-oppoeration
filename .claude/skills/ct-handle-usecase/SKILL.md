@@ -12,6 +12,14 @@ effort: low
 - Cần thêm bước kiểm soát chất lượng vào giữa quy trình
 - Phát sinh tình huống ngoại lệ chưa có hướng xử lý
 
+## Input
+
+```
+QUY TRÌNH HIỆN TẠI: [Tên quy trình cần bổ sung]
+THÊM VÀO SAU BƯỚC: [Số bước hoặc tên bước]
+TÌNH HUỐNG MỚI: [Mô tả tình huống chưa được cover]
+```
+
 ## Format
 
 ```

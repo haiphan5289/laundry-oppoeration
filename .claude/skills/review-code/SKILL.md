@@ -58,3 +58,30 @@ KẾT LUẬN: ☐ Triển khai được  ☐ Cần sửa trước  ☐ Thiết k
 - **Sau mỗi sự cố lớn**: Review quy trình liên quan ngay
 - **Hàng tháng**: Review các quy trình có nhiều phàn nàn
 - **Hàng quý**: Review toàn bộ SOP của tiệm
+
+## Ví dụ
+
+**Input**: Review quy trình "Nhận đồ qua shipper" vừa được viết mới.
+
+```
+REVIEW QUY TRÌNH: Nhận đồ qua shipper
+Người review: Lan  Ngày: 22/04/2026
+
+✅ ĐẠT:
+- Có bước xác nhận địa chỉ giao lại
+- Có bước chụp ảnh đồ khi nhận từ shipper
+- Chỉ rõ nhân viên ca phụ trách
+
+⚠️ CẦN CẢI THIỆN:
+- Chưa nói rõ ai chịu trách nhiệm nếu shipper giao nhầm đồ cho tiệm khác
+- Không có bước kiểm tra tình trạng đồ trước mặt shipper trước khi ký nhận
+
+❌ VẤN ĐỀ NGHIÊM TRỌNG:
+- Không có quy định thu tiền cọc qua kênh nào — rủi ro tranh chấp mất cọc
+
+ĐỀ XUẤT SỬA ĐỔI:
+1. Thêm bước: chụp ảnh đồ + ký xác nhận với shipper trước khi nhận vào tiệm
+2. Thêm quy định: cọc chỉ thu qua chuyển khoản có ảnh màn hình xác nhận
+
+KẾT LUẬN: ☑ Cần sửa trước  (sửa xong chạy thử 3 đơn trước khi triển khai chính thức)
+```

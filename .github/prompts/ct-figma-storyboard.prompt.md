@@ -36,3 +36,34 @@ Tạo flowchart dạng text theo format:
 QUY TRÌNH: [Tên quy trình cần vẽ]
 MỨC ĐỘ CHI TIẾT: [Tổng quan / Chi tiết]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+QUY TRÌNH: Xử lý khiếu nại khách hàng
+MỨC ĐỘ CHI TIẾT: Chi tiết
+```
+
+**Output**:
+```
+[Khách khiếu nại]
+    ↓
+Lắng nghe, không cắt lời
+    ↓
+Ghi nhận: mã đơn + nội dung khiếu nại
+    ↓
+Liên quan đến tiền/bồi thường?
+→ CÓ → Báo quản lý ngay (trong 15 phút)
+    ↓ KHÔNG
+Có thể xử lý ngay?
+→ CÓ → Xử lý (giặt lại, gấp lại, v.v.)
+    ↓ KHÔNG
+Xin lỗi + hẹn thời gian xử lý cụ thể
+    ↓
+Chụp ảnh bằng chứng + ghi sổ ca
+    ↓
+Liên hệ lại khách sau khi xử lý xong
+    ↓
+[HOÀN THÀNH]
+```

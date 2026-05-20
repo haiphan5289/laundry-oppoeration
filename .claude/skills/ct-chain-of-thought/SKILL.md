@@ -7,6 +7,14 @@ effort: high
 
 # Phân Tích Tình Huống Từng Bước
 
+## Input
+
+```
+TÌNH HUỐNG: [Mô tả vấn đề cần phân tích]
+TẦN SUẤT: [Lần đầu / Tái diễn / Thường xuyên]
+DỮ LIỆU QUAN SÁT: [Số liệu, thời điểm, nhân viên liên quan]
+```
+
 ## Khi nào dùng
 - Sự cố xảy ra nhiều lần không rõ nguyên nhân
 - Cần quyết định thay đổi quy trình lớn

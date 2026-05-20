@@ -33,3 +33,24 @@ MÃ ĐƠN: [#XXXX]
 BƯỚC HIỆN TẠI: [Tên bước]
 VẤN ĐỀ: [Nếu có]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+MÃ ĐƠN: #0452
+BƯỚC HIỆN TẠI: GIẶT
+VẤN ĐỀ: Máy giặt số 1 đang chạy đơn này bị lỗi E3 (mất cân bằng) dừng giữa chừng
+```
+
+**Phân tích**:
+- Đơn #0452 bị kẹt ở bước GIẶT — rơi vào "vùng mù" nếu không xử lý ngay
+- Dừng > 30 phút ở bước này → trigger quy trình chuyển máy dự phòng
+
+**Hành động**:
+1. Lấy đồ ra khỏi máy 1 (còn ướt, chưa xả)
+2. Chuyển sang máy 3 (đang trống), chạy lại chu kỳ xả + vắt (~20 phút)
+3. Cập nhật tracking: đơn #0452 → máy 3, dự kiến xong sấy lúc 14:30
+4. Nếu khách hẹn 14:00 → nhắn báo trễ 30 phút
+
+**Trạng thái sau xử lý**: [NHẬN ĐỒ] → [PHÂN LOẠI] → **[GIẶT — chuyển M3]** → [SẤY] → ...

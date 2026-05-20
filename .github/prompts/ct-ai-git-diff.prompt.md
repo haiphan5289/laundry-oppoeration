@@ -38,3 +38,37 @@ Nên áp dụng quy trình mới vì... / Cần điều chỉnh thêm vì...
 QUY TRÌNH CŨ: [Mô tả hoặc dán nội dung]
 QUY TRÌNH MỚI: [Mô tả hoặc dán nội dung]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+QUY TRÌNH CŨ: Nhận đồ → Cân → Ghi phiếu → Giặt
+QUY TRÌNH MỚI: Nhận đồ → Cân → Chụp ảnh tình trạng → Ghi phiếu → Phân loại → Giặt
+```
+
+**Quy trình CŨ**:
+```
+Bước 1: Nhận đồ từ khách
+Bước 2: Cân + ghi phiếu
+Bước 3: Giặt
+```
+
+**Quy trình MỚI**:
+```
+Bước 1: Nhận đồ từ khách
+Bước 2: Cân                          ← Không đổi
+Bước 2b: Chụp ảnh tình trạng đồ     ← [MỚI]
+Bước 3: Ghi phiếu                    ← Không đổi
+Bước 3b: Phân loại màu/chất liệu    ← [MỚI]
+Bước 4: Giặt                         ← Không đổi
+```
+
+**Phân tích thay đổi**:
+
+| Thay đổi | Loại | Tác động |
+|---------|------|---------|
+| Thêm bước chụp ảnh | Thêm | Tích cực — bằng chứng tình trạng đồ |
+| Thêm bước phân loại | Thêm | Tích cực — giảm phai màu, hư đồ |
+
+**Khuyến nghị**: Nên áp dụng quy trình mới — 2 bước thêm chỉ mất thêm 3 phút nhưng giảm đáng kể rủi ro khiếu nại.

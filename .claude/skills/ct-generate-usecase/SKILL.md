@@ -48,3 +48,29 @@ NGƯỜI THỰC HIỆN: [Nhân viên / Quản lý / Khách tự phục vụ]
 - Nhận đơn đặt trước qua điện thoại
 - Kiểm tra và bảo dưỡng máy định kỳ
 - Kết ca và bàn giao
+
+## Ví dụ SOP đã tạo
+
+**Input**:
+```
+QUY TRÌNH: Xử lý đồ khách không lấy sau 7 ngày
+MÔ TẢ: Đơn hàng đã xong nhưng khách không đến lấy, cần quy trình xử lý lưu kho
+NGƯỜI THỰC HIỆN: Nhân viên ca + Quản lý
+```
+
+**Output**:
+
+### Xử Lý Đồ Khách Không Lấy Sau 7 Ngày
+
+**Mục đích**: Bảo quản đồ và tránh thất lạc khi khách trễ hẹn
+**Người thực hiện**: Nhân viên ca + Quản lý (nếu quá 7 ngày)
+**Thời gian thực hiện**: 5 phút/đơn
+**Điều kiện áp dụng**: Đơn đã hoàn thành nhưng chưa giao sau 3 ngày
+
+| Bước | Hành động | Người làm | Thời gian |
+|------|-----------|-----------|-----------|
+| 1 | Gọi điện nhắc khách | Nhân viên ca | Ngày thứ 3 |
+| 2 | Chụp ảnh + ghi sổ lưu kho | Nhân viên ca | Ngày thứ 4 nếu chưa lấy |
+| 3 | Gửi tin nhắn nhắc lần 2 | Nhân viên ca | Ngày thứ 5 |
+| 4 | Báo quản lý | Nhân viên ca | Ngày thứ 7 |
+| 5 | Quản lý liên hệ và quyết định | Quản lý | Ngày thứ 7–10 |

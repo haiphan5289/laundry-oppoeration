@@ -61,3 +61,33 @@ Mục tiêu:
 
 Ghi chú: 
 ```
+
+## Ví dụ
+
+**Yêu cầu**: Tạo nhanh checklist ca đêm cho nhân viên mới.
+
+**Output sử dụng Template Checklist Ca**:
+
+```
+# Checklist Ca Đêm
+Ngày: ___/___/___ NV: _____________
+
+## Đầu ca (22:00–22:30)
+- [ ] Nhận bàn giao từ ca chiều (đơn đang chạy, tiền mặt, ghi chú sự cố)
+- [ ] Kiểm tra máy giặt 1–4 và máy sấy 1–3
+- [ ] Kiểm tra bột giặt và nước xả còn đủ ca không
+
+## Trong ca
+- [ ] Gắn tag mã đơn lên từng máy đang chạy
+- [ ] Không nhồi quá 80% công suất/máy
+- [ ] Nhắn tin khách khi đồ xong (trước giờ hẹn 30 phút)
+- [ ] Ghi sổ nếu phát sinh sự cố
+
+## Cuối ca (05:30–06:00)
+- [ ] Gấp và đóng gói đơn đã xong
+- [ ] Đếm tiền mặt khớp với số đơn đã thu
+- [ ] Ghi báo cáo ca, bàn giao cho ca sáng
+- [ ] Ghi chú sự cố (nếu có) vào sổ bàn giao
+```
+
+Thời gian tạo: 3 phút — sẵn sàng in và dùng ngay.

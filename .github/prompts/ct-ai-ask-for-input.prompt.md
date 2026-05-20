@@ -23,3 +23,18 @@ Không đề xuất giải pháp cho đến khi tôi xác nhận bạn đã có 
 TÌNH HUỐNG: [Mô tả vấn đề]
 THÔNG TIN CẦN LÀM RÕ: [Điều bạn muốn hỏi]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+TÌNH HUỐNG: Khách khiếu nại đồ giặt chưa sạch
+THÔNG TIN CẦN LÀM RÕ: Cần biết đồ là loại gì và đang ở giai đoạn nào
+```
+
+**Câu hỏi đầu tiên** (một câu, quan trọng nhất):
+> "Đồ chưa sạch ở vùng nào ạ — còn vết bẩn cụ thể, hay chỉ có mùi, hay bị ố sau khi giặt?"
+
+*(Khách trả lời: "Áo cotton trắng vẫn còn vết cà phê ở tay áo.")*
+
+→ Đủ thông tin để đề xuất: "Vết cà phê trên cotton trắng cần ngâm thêm với bột giặt đặc trị 15 phút rồi giặt lại chu kỳ ngắn. Mình giặt lại miễn phí cho anh/chị nhé."

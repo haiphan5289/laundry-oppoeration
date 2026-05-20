@@ -27,3 +27,22 @@ description: "Quy tắc nhận diện thương hiệu Tiệm Giặt Sấy 24h: m
 - Đồ được gấp gọn, đóng gói đẹp
 - Nhân viên mặc đồng phục chỉnh tề
 - Ánh sáng sáng, không gian thoáng
+
+## Ví dụ
+
+**Input**: Thiết kế banner khuyến mãi combo tháng 5.
+
+**Áp dụng quy tắc thương hiệu**:
+- Màu nền: Trắng hoặc xanh dương nhạt ✅ (không dùng đỏ/đen)
+- Font tiêu đề: Sans-serif đậm, cỡ lớn ✅
+- Giọng điệu: Thân thiện, ngắn gọn ✅
+
+**Copy chuẩn thương hiệu**:
+```
+🧺 COMBO THÁNG 5 — GIẶT SẤY TIẾT KIỆM!
+Đăng ký gói 10 lần giặt — tặng 1 lần sấy FREE
+
+✔ Nhận 24/7   ✔ Giao nhận tận nơi
+📞 Liên hệ ngay: 0901 234 567
+```
+Nền xanh dương nhạt, chữ navy, CTA màu cam nổi bật.

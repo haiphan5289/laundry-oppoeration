@@ -48,3 +48,41 @@ GHI CHÚ NHÂN VIÊN:
 | Giặt hấp | Giặt + là phẳng hơi nước | Cho đồ công sở |
 | Giặt đồ dày | Chăn, mền, gối | Tính riêng |
 | Giặt đặc biệt | Len, lụa, đồ hiệu | Tính theo món |
+
+## Ví dụ
+
+**Input**: Tạo dịch vụ "Giặt + Sấy + Gấp" cao cấp cho khách bận rộn.
+
+**Output**:
+
+```
+TÊN DỊCH VỤ: Giặt Sấy Gấp Trọn Gói
+MÃ DV: DV005
+
+MÔ TẢ:
+Giặt sạch + sấy khô + gấp phẳng gọn gàng — khách về nhà cất đồ được ngay.
+Phù hợp với dân văn phòng, gia đình bận rộn không có thời gian gấp đồ.
+
+BẢNG GIÁ:
+- Dưới 3kg: 90.000đ
+- 3–5kg: 120.000đ
+- Trên 5kg: 28.000đ/kg
+
+THỜI GIAN:
+- Thông thường: 5–6 tiếng
+- Cấp tốc (+30%): 3–4 tiếng
+
+QUY TRÌNH:
+1. Nhận đồ, cân, ghi phiếu (đánh dấu "Gói Trọn Gói")
+2. Phân loại + giặt theo chất liệu
+3. Sấy đến khô hoàn toàn
+4. Gấp phẳng từng món, xếp ngăn nắp theo loại (áo riêng, quần riêng)
+5. Đóng gói vào túi trong suốt, dán nhãn mã đơn bên ngoài
+
+ĐIỀU KIỆN:
+- Áp dụng cho đồ cotton, đồ thường
+- Không áp dụng cho đồ len/lụa/đặc biệt (dùng dịch vụ đặc biệt)
+
+GHI CHÚ NHÂN VIÊN:
+Gấp đồ đúng cách: áo gấp phẳng tay hoặc lướt bàn là nhẹ; quần gấp theo đường chỉ giữa.
+```

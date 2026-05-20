@@ -49,3 +49,20 @@ effort: low
 - Máy móc không để đồ lộn xộn bên ngoài
 - Có biển giá rõ ràng, dễ đọc
 - Có wifi cho khách chờ (nếu có)
+
+## Ví dụ
+
+**Tình huống**: Nhân viên mới hỏi "Khi nhận đồ mình nên ăn mặc và nói gì trước?"
+
+**Hình ảnh chuẩn**: Mặc áo polo xanh dương logo tiệm, đeo bảng tên rõ ràng, tạp dề sạch — khách thấy chuyên nghiệp từ đầu.
+
+**Câu nhận đồ chuẩn**:
+> "Dạ anh/chị cần giặt gì ạ? Mình cân xem nặng bao nhiêu kg nhé."
+
+**Khi báo delay**:
+> "Dạ mình xin lỗi anh/chị, máy đang chạy hết công suất nên đồ sẽ xong trễ hơn khoảng 1 tiếng. Mình sẽ nhắn anh/chị ngay khi xong nhé."
+
+**Khi giao đồ**:
+> "Anh/chị kiểm tra đồ giúp mình nhé. Nếu có gì không hài lòng thì báo mình ngay ạ."
+
+**Kết quả**: Khách cảm nhận tiệm chuyên nghiệp và đồng nhất — tạo tin tưởng lần đầu, dễ quay lại lần sau.

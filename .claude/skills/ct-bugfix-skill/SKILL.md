@@ -7,6 +7,14 @@ effort: medium
 
 # Xử Lý Sự Cố Vận Hành
 
+## Input
+
+```
+TÌNH HUỐNG: [Mô tả sự cố xảy ra]
+CA: [Sáng / Chiều / Tối / Đêm]
+ĐỐI TƯỢNG ẢNH HƯỞNG: [Máy số mấy / Đơn hàng / Khách hàng]
+```
+
 ## Phân loại sự cố
 
 ### 🔴 Khẩn cấp (xử lý trong 15 phút)
@@ -50,3 +58,16 @@ effort: medium
 - Đối chiếu phiếu nhận đồ gốc với bảng giá
 - Xin lỗi khách, điều chỉnh ngay
 - Ghi nhận để kiểm tra lại quy trình
+
+## Ví dụ
+
+**Tình huống**: 2h sáng ca đêm — máy giặt số 1 dừng giữa chừng, đèn báo lỗi E3 (mất cân bằng), đồ của đơn #0318 đang bên trong.
+
+**Xử lý**:
+1. Dừng máy hoàn toàn, không cố khởi động lại ngay
+2. Mở cửa máy, lấy đồ ra — đồ còn ướt, chưa hoàn thành chu kỳ xả
+3. Chụp ảnh trạng thái đồ và màn hình lỗi
+4. Chuyển đồ sang máy giặt số 3 (đang trống), chạy lại chu kỳ xả + vắt
+5. Ghi vào sổ sự cố: thời điểm, mã lỗi, đơn bị ảnh hưởng
+6. Nhắn quản lý: "Máy 1 lỗi E3 lúc 02:15. Đơn #0318 đã chuyển sang máy 3. Dự kiến xong 03:00. Cần gọi kỹ thuật sáng mai."
+7. Treo bảng "Đang bảo trì" lên máy số 1

@@ -27,3 +27,17 @@ THỜI GIAN: [Hẹn giờ trả]
 ```
 
 Output: Danh sách tags phù hợp cho đơn hàng này.
+
+## Ví dụ
+
+**Input**:
+```
+MÔ TẢ ĐỒ: 3 áo trắng, 1 áo len xám, 2 quần jean đen
+YÊU CẦU: Khách muốn cấp tốc, áo len không sấy
+THỜI GIAN: Hẹn lấy lúc 14h
+```
+
+**Output tags**:
+`#giặt-nhanh` `#cấp-tốc` `#hẹn-giờ` `#len` `#jean` `#cần-chú-ý`
+
+**Ghi chú phiếu**: Áo len — KHÔNG SẤY. Ưu tiên xử lý trước 13:30 để giao đúng 14h.

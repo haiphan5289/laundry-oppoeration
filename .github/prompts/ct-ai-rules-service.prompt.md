@@ -27,3 +27,16 @@ description: "Quy tắc thiết kế và chuẩn hóa dịch vụ mới cho ti�
 - Đồ hư sẵn nặng mà khách không xác nhận
 - Đồ cần giặt khô chuyên dụng
 - Đồ giá trị cao quá ngưỡng bồi thường của tiệm
+
+## Ví dụ
+
+**Input**: Thiết kế dịch vụ "Giặt chăn mền theo mùa" giá 150.000đ/bộ.
+
+**Áp dụng quy tắc thiết kế dịch vụ**:
+
+✅ Tên rõ ràng: "Giặt + Sấy Chăn Mền Trọn Bộ"
+✅ Đơn giá theo món (không theo kg): 150.000đ/bộ chăn đơn, 200.000đ/bộ chăn đôi
+✅ Thời gian thực tế (có buffer): 5–6 tiếng (không phải "4 tiếng" lý tưởng)
+✅ Điều kiện áp dụng: Chăn cotton/polyester, gối thường
+✅ Điều kiện không áp dụng: Chăn len, chăn lông vũ, chăn có viền ren phức tạp
+✅ Giá cấp tốc: +40% (không phải +30% vì tải nặng, khó xử lý nhanh)

@@ -7,6 +7,15 @@ effort: low
 
 # Ghi Nhận & Theo Dõi Vấn Đề Vận Hành
 
+## Input
+
+```
+TÌNH HUỐNG: [Mô tả sự cố cần ghi nhận]
+CA: [Sáng / Chiều / Tối / Đêm]
+NHÂN VIÊN BÁO: [Tên NV]
+ĐỘ KHẨN: [Khẩn cấp / Ưu tiên cao / Bình thường]
+```
+
 ## Format ticket sự cố
 
 ```

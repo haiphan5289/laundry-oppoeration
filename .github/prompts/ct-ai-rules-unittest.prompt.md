@@ -25,3 +25,18 @@ description: "Quy tắc kiểm tra và đánh giá quy trình vận hành trư�
 - Theo dõi chặt 2 tuần đầu
 - Thu thập feedback nhân viên
 - Review sau 1 tháng
+
+## Ví dụ
+
+**Quy trình test**: Kiểm tra SOP "Nhận đồ qua shipper" trước khi ra mắt chính thức.
+
+**Kết quả chạy thử nội bộ (22/04/2026)**:
+
+| Tiêu chí | Kết quả | Pass/Fail |
+|---------|---------|-----------|
+| NV hiểu được | Tự làm được sau 1 lần đọc | ✅ Pass |
+| Thời gian | 12 phút (dự kiến 10 phút, lệch 20%) | ✅ Pass |
+| Sự cố trong 5 đơn thử | 1 sự cố nhỏ (thiếu trường địa chỉ) | ⚠️ Cần sửa |
+
+**Điều chỉnh**: Cập nhật phiếu thêm trường địa chỉ → Test lại 3 đơn → Triển khai từ 25/04/2026.
+**Theo dõi 2 tuần đầu**: Kiểm tra báo cáo ca hàng ngày, họp review ngắn vào 09/05/2026.

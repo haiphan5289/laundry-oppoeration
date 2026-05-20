@@ -7,6 +7,12 @@ effort: low
 
 # Hỏi Thêm Trước Khi Xử Lý
 
+## Input
+
+```
+TÌNH HUỐNG: [Mô tả ngắn tình huống cần hỏi thêm thông tin]
+```
+
 ## Khi nào dùng
 - Mô tả tình huống quá ngắn hoặc thiếu thông tin
 - Không rõ đây là sự cố khẩn cấp hay bình thường
@@ -33,3 +39,21 @@ effort: low
 - Hỏi không quá 3 câu mỗi lần
 - Hỏi câu quan trọng nhất trước
 - Sau khi có đủ thông tin, đề xuất ngay — không hỏi thêm
+
+## Ví dụ
+
+**Input nhận được**: "Áo của khách bị hỏng."
+
+Mô tả quá ngắn → cần hỏi thêm.
+
+**Câu hỏi 1 (quan trọng nhất)**:
+> "Áo bị hỏng như thế nào cụ thể ạ? Co rút, phai màu, hay rách/cháy?"
+
+**Khách trả lời**: "Phai màu, áo trắng bị ố xanh."
+
+**Câu hỏi 2**:
+> "Áo được giặt chung với đồ màu nào ạ? Và khách phát hiện khi nào — lúc ở tiệm hay khi về nhà?"
+
+**Khách trả lời**: "Phát hiện khi lấy đồ tại tiệm. Có vẻ giặt chung với áo navy."
+
+→ Đủ thông tin. Đề xuất ngay: "Đây là lỗi phân loại đồ — áo trắng và áo navy phải giặt riêng. Chụp ảnh ngay, báo quản lý, và đề xuất bồi thường hoặc giặt lại miễn phí cho khách."

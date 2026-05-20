@@ -46,3 +46,22 @@ effort: medium
 - Tỷ lệ khiếu nại: ≤ 2%
 - Máy hoạt động đủ công suất: ≥ 90%
 - Đánh giá 5 sao từ khách: ≥ 80%
+
+## Ví dụ
+
+**Audit cuối ca chiều thứ Tư 22/04/2026 — NV: Lan**
+
+Chất lượng dịch vụ:
+- ✅ 12/12 đơn hoàn thành đúng giờ cam kết
+- ✅ Không có đơn thất lạc
+- ⚠️ Đơn #0445: áo có mùi nhẹ sau sấy — nhận lại giặt lại miễn phí
+
+Vận hành:
+- ✅ 12 phiếu nhận/giao đầy đủ
+- ⚠️ Máy giặt số 2 rung nhẹ hơn bình thường — ghi sổ bảo dưỡng
+
+Tài chính:
+- ✅ Doanh thu 1.240.000đ khớp 12 đơn
+- ✅ Tiền mặt bàn giao đúng
+
+**Kết luận**: Ca đạt, cần theo dõi máy số 2 và xử lý đơn #0445 ở ca tối.

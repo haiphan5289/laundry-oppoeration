@@ -40,3 +40,31 @@ KIỂM TRA ĐỒ - Mã đơn: #_______
 ```
 LOẠI KIỂM TRA: [Máy móc/Chất lượng/Kho/Vệ sinh/Bàn giao ca]
 ```
+
+## Ví dụ
+
+**Input**: `LOẠI KIỂM TRA: Bàn giao ca`
+
+**Output**:
+```
+KIỂM TRA BÀN GIAO CA - Ca: Chiều → Tối
+Ngày: 22/04/2026  NV bàn giao: Lan  NV nhận: Minh
+
+MÁY MÓC
+- [ ] Máy giặt 1–4: ☑ OK | Ghi chú: Máy 2 rung nhẹ — cần theo dõi
+- [ ] Máy sấy 1–3: ☑ OK
+
+ĐƠN HÀNG
+- [ ] Đơn đang chạy: 2 (M1: #0461, M3: #0462)
+- [ ] Đơn chờ xử lý: 1 (#0463, khách hẹn 22h)
+- [ ] Đơn xong chờ giao: 3
+
+TIỀN MẶT
+- [ ] Tổng doanh thu ca chiều: 1.420.000đ ✅
+- [ ] Tiền mặt bàn giao: 850.000đ (đã thu cọc 570.000đ)
+
+GHI CHÚ SỰ CỐ
+- Máy 2 có tiếng rung — chưa ảnh hưởng hoạt động, báo kỹ thuật sáng mai
+
+NV bàn giao ký: _______  NV nhận ký: _______
+```

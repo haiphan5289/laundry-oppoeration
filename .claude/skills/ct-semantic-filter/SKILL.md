@@ -37,3 +37,21 @@ effort: low
 - Đồ bị hư sẵn nặng mà không chụp ảnh xác nhận
 - Đồ cần giặt khô chuyên dụng (không có thiết bị)
 - Đồ có giá trị đặc biệt cao mà rủi ro không tương xứng
+
+## Ví dụ
+
+**Đơn phức tạp**: Chị Hoa mang đến 1 túi gồm: 3 áo trắng, 2 áo navy, 1 áo len xám nhạt, 1 quần jean đen, 2 bộ đồ trẻ em màu pastel.
+
+**Phân loại**:
+
+| Nhóm | Đồ | Chương trình | Lưu ý |
+|------|----|-------------|-------|
+| Trắng | 3 áo trắng | Cotton 40°C | Có thể dùng tẩy nhẹ nếu cần |
+| Tối | 2 áo navy + quần jean đen | Lạnh 30°C, lộn trái | Giặt riêng tránh phai sang đồ khác |
+| Đặc biệt | 1 áo len xám | Giặt tay / chu kỳ nhẹ 20°C | KHÔNG sấy — phơi tự nhiên |
+| Trẻ em | 2 bộ đồ pastel | Nhẹ 30°C | Giặt riêng khỏi đồ người lớn |
+
+**Tư vấn khách**:
+> "Dạ áo len của chị mình sẽ giặt tay nhẹ nhàng và phơi thôi — không sấy được nhé ạ. Mình tách ra tính dịch vụ đặc biệt thêm 15.000đ. Chị đồng ý không ạ?"
+
+**Kết quả**: Phân ra 4 mẻ giặt riêng — tránh phai màu và co rút đồ len.

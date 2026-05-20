@@ -44,3 +44,23 @@ effort: low
 - Giá tính theo kg thực tế sau khi cân
 - Thanh toán khi lấy đồ (hoặc đặt cọc 30% với đơn lớn)
 - Không nhận giặt đồ cưới/đồ hiệu giá trị cao
+
+## Ví dụ
+
+**Tình huống**: Khách mang đến 4.5kg áo quần thường (giặt + sấy) và 1 chăn đôi.
+
+**Báo giá chuẩn** (nhân viên tra bảng giá rồi tính):
+
+| Hạng mục | Tính | Ghi chú |
+|----------|------|---------|
+| Giặt + Sấy 4.5kg | 4.5 × [giá/kg] | Tối thiểu 2kg — đạt |
+| Chăn đôi | [giá/cái] | Tính theo món |
+| **Tổng** | **[X]đ** | |
+
+**Câu báo giá cho khách**:
+> "Dạ phần áo quần 4.5kg giặt + sấy là [X]đ, chăn đôi [Y]đ — tổng cộng [Z]đ ạ. Xong khoảng [giờ]. Anh/chị đặt cọc 30% là [0.3Z]đ nhé ạ?"
+
+**Lưu ý áp dụng bảng giá**:
+- Luôn báo từng hạng mục riêng — khách thấy rõ, tránh tranh chấp
+- Không báo giá từ trí nhớ — tra bảng giá hiện hành trước mỗi lần tư vấn
+- Thêm buffer 30 phút vào thời gian cam kết để tránh trễ hẹn

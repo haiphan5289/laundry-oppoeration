@@ -7,6 +7,14 @@ effort: medium
 
 # Thiết Kế Layout Vận Hành Tiệm
 
+## Input
+
+```
+LOẠI THIẾT KẾ: [Bảng giá / Sơ đồ bố trí / Biển hiệu / Banner khuyến mãi]
+THÔNG TIN HIỂN THỊ: [Nội dung cần có trên thiết kế]
+KÍCH THƯỚC: [A0 / A1 / A3 / Khác]
+```
+
 ## Loại thiết kế
 
 ### Bảng giá treo tiệm
@@ -36,3 +44,27 @@ effort: medium
 - **Font chữ**: Rõ ràng, không serif, cỡ chữ lớn
 - **Hình ảnh**: Máy giặt hiện đại, đồ sạch thơm
 - **Thông tin liên hệ**: Luôn có SĐT nổi bật
+
+## Ví dụ
+
+**Yêu cầu**: Tạo bảng giá treo tiệm khổ A1.
+
+**Layout đề xuất**:
+```
+┌──────────────────────────────────────────┐
+│     TIỆM GIẶT SẤY 24H  ☎ 0901 234 567  │  ← Header xanh dương
+├──────────────────────────────────────────┤
+│  DỊCH VỤ          ĐƠN GIÁ    THỜI GIAN │
+│  Giặt thường      25.000đ/kg  3–4 tiếng │
+│  Giặt + Sấy       35.000đ/kg  4–5 tiếng │
+│  Giặt nhanh       +30%        1.5–2 tiếng│
+│  Chăn đơn         80.000đ     4–5 tiếng │
+│  Chăn đôi        120.000đ     5–6 tiếng │
+│  Giặt sơ mi/vest  30.000đ/cái 2–3 tiếng │
+├──────────────────────────────────────────┤
+│  ✓ Nhận 24/7   ✓ Giao nhận tận nơi     │  ← Footer trắng
+└──────────────────────────────────────────┘
+```
+- Chữ dịch vụ: font 36pt, đậm
+- Số giá: font 40pt, màu cam nổi bật
+- In trên nền trắng, viền xanh dương

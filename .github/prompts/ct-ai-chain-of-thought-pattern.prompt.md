@@ -25,3 +25,24 @@ Khi gặp tình huống phức tạp, hãy phân tích **từng bước** theo f
 ---
 
 Trình bày từng bước rõ ràng. Không nhảy sang bước sau khi bước trước chưa rõ.
+
+## Ví dụ
+
+**Input**: Mỗi cuối tuần đơn bị delay 2–3 tiếng, khách phàn nàn nhiều.
+
+**Bước 1 — Hiện trạng**: Thứ 7–CN, nhiều đơn giao trễ 2–3 tiếng so với cam kết.
+
+**Bước 2 — Dữ liệu**: Cuối tuần nhận 40–50 đơn/ngày, ngày thường 20–25 đơn. Số máy không đổi: 4 giặt + 3 sấy.
+
+**Bước 3 — Nguyên nhân (5 Whys)**:
+- Tại sao delay? → Máy chạy không đủ nhanh cho lượng đơn
+- Tại sao không đủ? → Số máy cố định, tải tăng gấp đôi
+- Tại sao không tăng nhân sự? → Chưa có quy định tăng ca cuối tuần
+
+**Bước 4 — Tác động**: Khách phàn nàn → giảm đánh giá 5 sao → nhân viên tăng ca không lương → burnout.
+
+**Bước 5 — Giải pháp**:
+- Ngắn hạn: Giới hạn nhận đơn online cuối tuần (tối đa 35 đơn/ngày)
+- Dài hạn: Thêm 1 máy giặt hoặc bố trí 2 nhân viên ca sáng cuối tuần
+
+**Bước 6 — Kế hoạch**: Quản lý triển khai giới hạn đơn từ tuần tới, review sau 2 tuần theo KPI on-time.

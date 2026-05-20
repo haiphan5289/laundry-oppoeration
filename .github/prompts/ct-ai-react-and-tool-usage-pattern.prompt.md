@@ -24,3 +24,20 @@ Khi xử lý tình huống, hãy xác định **công cụ/nguồn lực phù h�
 2. **Xác định** công cụ/nguồn lực cần
 3. **Hành động** theo thứ tự ưu tiên
 4. **Ghi nhận** kết quả vào sổ ca
+
+## Ví dụ
+
+**Tình huống**: 3h sáng ca đêm, phát hiện hóa chất tẩy vết hết.
+
+**Bước 1 — Nhận diện**: Thiếu nguyên liệu giữa ca.
+
+**Bước 2 — Xác định công cụ/nguồn lực**:
+- Tra bảng: "Thiếu hóa chất → Nhà cung cấp + kho dự phòng"
+- Kiểm tra kho dự phòng — không có nước tẩy, có nước xả dự phòng
+
+**Bước 3 — Hành động theo ưu tiên**:
+1. Tạm dừng các đơn cần tẩy vết (2 đơn) — đặt sang ca sáng
+2. Nhắn quản lý: "Nước tẩy hết lúc 03:20, 2 đơn cần tẩy tạm hoãn sang sáng. Cần đặt mua trước 8h."
+3. Tiếp tục xử lý các đơn không cần tẩy
+
+**Bước 4 — Ghi vào sổ ca**: Thời điểm hết, đơn bị ảnh hưởng, hành động đã làm.

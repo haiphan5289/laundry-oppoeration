@@ -27,3 +27,21 @@ Khi nhận được mô tả tình huống chưa đầy đủ, hãy **chủ đ�
 **Khi liên quan đến nhân viên:**
 - Ca nào? Bao nhiêu người đang có mặt?
 - Tình huống đã xảy ra lần nào trước đây chưa?
+
+## Ví dụ
+
+**Input nhận được**: "Đồ khách bị hỏng."
+
+Mô tả quá ngắn → hỏi ngược.
+
+**Câu hỏi 1** (quan trọng nhất):
+> "Đồ bị hỏng như thế nào ạ — co rút, phai màu, hay rách/cháy?"
+
+**Khách trả lời**: "Áo trắng bị ố xanh, có vẻ giặt chung với áo navy."
+
+**Câu hỏi 2**:
+> "Khách phát hiện lúc nào — đang ở tiệm hay khi về nhà rồi?"
+
+**Khách trả lời**: "Đang ở tiệm, vừa kiểm tra lúc lấy đồ."
+
+→ Đủ thông tin. Đề xuất ngay: "Lỗi phân loại đồ — chụp ảnh ngay, báo quản lý, đề nghị giặt lại miễn phí hoặc bồi thường tùy thiệt hại."

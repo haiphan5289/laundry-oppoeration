@@ -24,3 +24,24 @@ CA: [Sáng/Chiều/Tối/Đêm]
 ```
 
 **🎯 Bắt đầu:** Mô tả tình huống bạn cần xử lý.
+
+## Ví dụ
+
+**Input**:
+```
+TÌNH HUỐNG: Máy sấy số 2 không nóng từ tối qua
+CA: Sáng
+ƯU TIÊN: Cao
+```
+
+**Phản hồi (ưu tiên Cao — hỏi 1–2 câu rồi xử lý ngay)**:
+
+**Câu hỏi 1**: Hiện có đồ đang trong máy sấy số 2 không? Nếu có, đồ của đơn nào?
+
+*(Sau khi biết: máy trống, đơn đêm đã chuyển sang máy khác)*
+
+**Câu hỏi 2**: Ca tối đêm qua đã ghi nhận sự cố này vào sổ chưa?
+
+*(Sau khi biết: chưa ghi)*
+
+**Xác nhận xử lý**: Treo bảng "Đang bảo trì" lên máy số 2, ghi ticket sự cố, lên lịch kỹ thuật viên hôm nay. Ca sáng tiếp tục dùng 3 máy sấy còn lại — giám sát tải. Xác nhận xử lý theo hướng này?

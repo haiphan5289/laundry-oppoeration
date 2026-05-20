@@ -29,3 +29,25 @@ KẾT QUẢ:
 - Kiểm tra chất lượng đồ trước giao
 - Kiểm tra bàn giao ca
 - Kiểm tra vệ sinh tiệm
+
+## Ví dụ
+
+**Input**: Tạo checklist kiểm tra máy đầu ca sáng.
+
+**Output**:
+```
+CHECKLIST: Kiểm tra máy đầu ca
+Ca: Sáng  Ngày: 22/04/2026  NV: Lan
+
+- [ ] Máy giặt 1: cửa kính OK, không mùi lạ, chạy thử xả nước
+- [ ] Máy giặt 2: cửa kính OK, không mùi lạ, chạy thử xả nước
+- [ ] Máy giặt 3: cửa kính OK, không mùi lạ, chạy thử xả nước
+- [ ] Máy giặt 4: cửa kính OK, không mùi lạ, chạy thử xả nước
+- [ ] Máy sấy 1: lint trap sạch, không mùi khét, đạt nhiệt sau 5 phút
+- [ ] Máy sấy 2: lint trap sạch, không mùi khét, đạt nhiệt sau 5 phút
+- [ ] Máy sấy 3: lint trap sạch, không mùi khét, đạt nhiệt sau 5 phút
+
+KẾT QUẢ:
+☑ Đạt — tất cả 7 thiết bị OK
+☐ Cần xử lý: ________________
+```

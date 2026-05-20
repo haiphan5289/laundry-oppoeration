@@ -37,3 +37,25 @@ TUỔI MÁY: [Số năm]
 VẤN ĐỀ: [Mô tả tình trạng]
 CHI PHÍ SỬA GẦN NHẤT: [Số tiền]
 ```
+
+## Ví dụ
+
+**Input**:
+```
+THIẾT BỊ: Máy giặt LG số 3
+TUỔI MÁY: 6 năm
+VẤN ĐỀ: Sửa 4 lần trong 8 tháng (lỗi motor, bơm nước, gioăng cửa, board điều khiển)
+CHI PHÍ SỬA GẦN NHẤT: 6.000.000đ tổng cộng
+```
+
+**Phân tích**:
+
+**1. Hiện trạng**: 6 tuổi, 4 lần sửa/8 tháng — tần suất hỏng cao bất thường.
+
+**2. Chi phí tiếp tục dùng**: Dự kiến sửa 2–3 lần/năm × 1.500.000đ = 3–4.5 triệu/năm + tổn thất khi hỏng giữa ca.
+
+**3. Chi phí thay mới**: Máy Samsung 10kg ≈ 12 triệu. Lắp đặt + đào tạo ≈ 500.000đ.
+
+**4. ROI**: Break-even sau 2.5–3 năm (tiết kiệm chi phí sửa + điện). Máy mới tiêu thụ điện ít hơn 20–25%.
+
+**5. Quyết định**: **Thay mới** — chi phí sửa đã đạt 50% giá máy mới, nguy cơ hỏng tiếp cao, ảnh hưởng vận hành ca đêm. Thời điểm: thứ Tư 3h–5h sáng (ít đơn nhất).

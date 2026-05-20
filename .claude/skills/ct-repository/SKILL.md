@@ -41,3 +41,22 @@ Nhân viên kiểm: _____________
 - Hóa chất để xa tầm tay trẻ em, tránh nắng trực tiếp
 - Bột giặt để nơi khô ráo, đậy kín sau khi dùng
 - Không pha trộn các loại hóa chất với nhau
+
+## Ví dụ
+
+**Kiểm kê đầu tuần thứ Hai 22/04/2026 — Ca sáng, NV: Minh**
+
+```
+KIỂM KÊ VẬT TƯ - Ca: Sáng  Ngày: 22/04/2026
+Bột giặt còn: 2.5 kg       ← DƯỚI MỨC TỐI THIỂU (5kg) → ĐẶT HÀNG
+Nước xả còn: 3.2 lít       ← Đủ
+Nước tẩy còn: 1.8 lít      ← Sắp hết (< 2 lít) → Báo quản lý
+Túi nilon còn: 85 cái      ← Đủ
+Tag mã đơn còn: 210 cái    ← Đủ
+Nhân viên kiểm: Minh
+```
+
+**Hành động sau kiểm kê**:
+- Nhắn quản lý: "Bột giặt còn 2.5kg (tối thiểu 5kg) và nước tẩy còn 1.8 lít — cần đặt hàng hôm nay."
+- Quản lý đặt 10kg bột giặt + 5 lít nước tẩy, giao chiều cùng ngày
+- Cập nhật sổ tồn kho sau khi nhập hàng

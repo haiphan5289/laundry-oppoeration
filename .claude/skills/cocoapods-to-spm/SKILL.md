@@ -7,6 +7,14 @@ effort: medium
 
 # Nâng Cấp Thiết Bị & Quy Trình
 
+## Input
+
+```
+TÌNH HUỐNG: [Mô tả thiết bị/quy trình cần nâng cấp]
+LOẠI: [Thiết bị / Quy trình]
+PHƯƠNG ÁN ĐÃ THỬ: [Đã sửa chữa/thay thế gì chưa]
+```
+
 ## Khi nào cần nâng cấp
 
 ### Thiết bị
@@ -46,3 +54,18 @@ effort: medium
 - [ ] Chạy thử song song 1 tuần
 - [ ] Đào tạo nhân viên
 - [ ] Triển khai chính thức + theo dõi 2 tuần đầu
+
+## Ví dụ
+
+**Tình huống**: Máy giặt số 3 đã sửa 4 lần trong 8 tháng, chi phí sửa tổng cộng 6 triệu đ, giá máy mới tương đương 12 triệu đ.
+
+**Quyết định**: Thay máy mới — chi phí sửa đã đạt 50% giá mới, nguy cơ hỏng tiếp cao.
+
+**Kế hoạch thực hiện**:
+- Thứ Hai: Quản lý duyệt mua máy Samsung WW10TP44DSH (10kg), đặt hàng
+- Thứ Tư 3h sáng: Kỹ thuật viên mang máy cũ ra, lắp máy mới vào
+- 5h sáng: Test chu kỳ giặt thử với 4kg đồ khô — kiểm tra rung, thoát nước, nhiệt
+- 6h sáng: Đưa vào vận hành ca sáng bình thường
+- Ghi sổ bảo dưỡng: ngày lắp đặt 22/04/2026, số serial, nhà cung cấp, bảo hành 24 tháng
+
+**Kết quả**: Ca sáng không bị gián đoạn, máy mới tiết kiệm điện hơn 20% so với máy cũ.

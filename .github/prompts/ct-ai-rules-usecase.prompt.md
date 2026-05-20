@@ -24,3 +24,21 @@ description: "Quy tắc thiết kế và viết quy trình nghiệp vụ (SOP) c
 - Nhân viên mới đọc có hiểu không?
 - Thực hiện thử có vướng mắc không?
 - Cover hết các tình huống thường gặp chưa?
+
+## Ví dụ
+
+**Input**: Viết SOP "Nhận đồ từ khách đến trực tiếp".
+
+**SOP đúng quy tắc** (1 bước = 1 hành động, dùng động từ chủ động):
+
+| Bước | Hành động | Người làm | Thời gian |
+|------|-----------|-----------|-----------|
+| 1 | Chào hỏi khách, hỏi dịch vụ cần | NV ca | 1 phút |
+| 2 | Cân đồ + đếm số lượng | NV ca | 2 phút |
+| 3 | Chụp ảnh đồ có dấu hiệu bất thường | NV ca | 1 phút |
+| 4 | Ghi phiếu nhận đồ đầy đủ | NV ca | 3 phút |
+| 5 | Gắn tag mã đơn vào túi đựng đồ | NV ca | 1 phút |
+| 6 | Xác nhận giờ hẹn trả + giá với khách | NV ca | 1 phút |
+| 7 | Thu cọc (nếu đơn > 100.000đ) | NV ca | 1 phút |
+
+**Sai** (bước mơ hồ): ❌ "Kiểm tra kỹ đồ của khách" → không rõ làm gì cụ thể.

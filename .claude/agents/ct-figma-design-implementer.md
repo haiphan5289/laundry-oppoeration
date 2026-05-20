@@ -42,3 +42,35 @@ Mỗi tài liệu thiết kế bao gồm:
 1. Mô tả layout/cấu trúc
 2. Nội dung đầy đủ
 3. Ghi chú in ấn/triển khai
+
+## Ví dụ
+
+**Input**: "Tạo phiếu nhận đồ dành riêng cho dịch vụ giao nhận tận nơi."
+
+**Phản hồi**:
+
+**1. Mô tả layout**: Phiếu A5, 2 liên giấy than — bổ sung trường địa chỉ và giờ hẹn giao so với phiếu chuẩn.
+
+**2. Nội dung**:
+```
+TIỆM GIẶT SẤY 24H — PHIẾU NHẬN ĐỒ GIAO NHẬN
+─────────────────────────────────────────
+Mã đơn: #_______ Ngày: ___/___/___
+Loại: ☑ Giao nhận tận nơi
+
+THÔNG TIN KHÁCH
+Tên: ___________________ SĐT: _______________
+Địa chỉ nhận đồ: ________________________________
+Địa chỉ giao lại: ________________________________
+Giờ hẹn giao:    ___/___/___ lúc ________
+
+DANH SÁCH ĐỒ + DỊCH VỤ  (như phiếu chuẩn)
+
+Phí ship: ______đ   Tổng: ______đ
+Cọc (CK): ______đ   Còn lại: ______đ
+─────────────────────────────────────────
+Chụp ảnh đồ khi nhận: ☐ Đã chụp
+NV nhận: _______________
+```
+
+**3. Ghi chú in ấn**: In A5, 2 liên giấy than — liên 1 giao khách/shipper, liên 2 lưu tiệm.

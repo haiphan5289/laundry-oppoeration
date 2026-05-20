@@ -28,3 +28,31 @@ description: "Quy tắc tạo template nhanh cho quy trình, checklist, phiếu 
 - Tóm tắt số liệu đầu tiên
 - Chi tiết sau
 - Có phần "Kiến nghị/Vấn đề cần xử lý"
+
+## Ví dụ
+
+**Input**: Tạo template báo cáo tuần cho quản lý.
+
+**Output** (đúng quy tắc: số liệu trước, chi tiết sau):
+```
+# BÁO CÁO TUẦN 17 (21–27/04/2026)
+Người tổng hợp: ___  Ngày: ___/___/___
+
+## TÓM TẮT
+Tổng đơn: ___  Doanh thu: ___đ  On-time: ___%  Khiếu nại: ___
+
+## CHI TIẾT THEO CA
+| Ca | NV | Đơn | Doanh thu | Sự cố |
+|----|----|-----|-----------|-------|
+| Sáng T2 | | | | |
+| Chiều T2 | | | | |
+...
+
+## THIẾT BỊ
+- Sự cố phát sinh: 
+- Bảo dưỡng đã thực hiện:
+
+## KIẾN NGHỊ / VẤN ĐỀ CẦN XỬ LÝ
+1. 
+2. 
+```

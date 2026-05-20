@@ -7,6 +7,13 @@ effort: low
 
 # Tạo Mẫu Phiếu Vận Hành
 
+## Input
+
+```
+LOẠI PHIẾU: [Nhận đồ / Giao đồ / Kiểm tra ca / Sự cố]
+THÔNG TIN CẦN GHI: [Tên khách, SĐT, mã đơn, dịch vụ, giá, giờ hẹn...]
+```
+
 ## Loại phiếu
 
 ### Phiếu Nhận Đồ
@@ -67,4 +74,34 @@ Túi đựng: ☐Đủ ☐Sắp hết ☐Hết
 BÀN GIAO
 Đơn đang chạy: ___ Đơn chờ: ___
 Ghi chú: ____________________________
+```
+
+## Ví dụ phiếu đã điền thực tế
+
+```
+TIỆM GIẶT SẤY 24H
+─────────────────────────────
+Mã đơn: #0452  Ngày: 22/04/2026
+Giờ nhận: 08:30  Ca: Sáng
+
+THÔNG TIN KHÁCH HÀNG
+Tên: Anh Tuấn
+SĐT: 0901 234 567
+
+DANH SÁCH ĐỒ
+STT | Mô tả           | Số lượng | Ghi chú
+ 1  | Áo sơ mi trắng  | 3        | 1 cái ố vàng cổ
+ 2  | Quần âu         | 2        |
+ 3  | Áo thun         | 4        |
+
+Tổng kg: 3.2 kg
+DỊCH VỤ: ☑ Giặt thường
+
+Tổng tiền: 64.000 đ
+Đặt cọc:  30.000 đ
+Hẹn trả:  22/04/2026 lúc 14:00
+
+Nhân viên nhận: Lan
+─────────────────────────────
+Lưu ý: Áo sơ mi #1 có vết ố cổ áo — đã chụp ảnh
 ```

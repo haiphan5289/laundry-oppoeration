@@ -25,3 +25,18 @@ description: "Quy trình tính tiền, thu ngân, và quản lý POS cho tiệm 
 - Đối chiếu với tổng đơn hoàn thành
 - Ký sổ bàn giao
 - Báo cáo chênh lệch (nếu có)
+
+## Ví dụ
+
+**Tình huống**: Khách giao đồ, phiếu ghi 64.000đ, đã cọc 30.000đ.
+
+**Quy trình tính tiền chuẩn**:
+1. Lấy phiếu gốc: dịch vụ Giặt thường 3.2kg × 20.000đ/kg = 64.000đ
+2. Trừ cọc: 64.000đ − 30.000đ = **còn lại 34.000đ**
+3. Thu 34.000đ từ khách
+4. Ghi phiếu giao: "Thu 34.000đ, tổng 64.000đ, mã #0452"
+5. Ghi sổ doanh thu ca: +64.000đ
+
+**Xử lý sai lệch** (ví dụ tính nhầm 68.000đ):
+> "Dạ mình xin lỗi anh/chị, mình tính nhầm. Đúng ra chỉ 64.000đ, còn lại 34.000đ thôi ạ."
+Hoàn lại 4.000đ ngay, ghi nhận sai lệch vào sổ.

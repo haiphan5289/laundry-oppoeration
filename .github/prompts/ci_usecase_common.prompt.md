@@ -28,3 +28,21 @@ description: "Quy trình chung áp dụng cho mọi tình huống vận hành ti
 - Kiểm kê nguyên liệu
 - Viết ghi chú bàn giao ca
 - Đếm và bàn giao tiền mặt
+
+## Ví dụ
+
+**Ca chiều 22/04/2026 — NV: Lan vận hành theo quy trình chung**:
+
+**Đầu ca 14:00**:
+- Kiểm tra 4 máy giặt + 3 máy sấy → tất cả OK
+- Đếm tiền bàn giao từ ca sáng: 450.000đ ✅
+- Đọc ghi chú ca sáng: "Đơn #0445 khách hẹn lấy 16h"
+
+**Trong ca**:
+- Xử lý đơn ưu tiên P1 (hẹn giờ) trước
+- Phát hiện máy giặt 2 rung nhẹ → ghi ngay vào sổ: "14:45 — Máy 2 rung nhẹ khi vắt, chưa ảnh hưởng"
+
+**Cuối ca 21:40**:
+- 2 đơn đang chạy → ghi rõ cho ca tối: "M1: #0461 xong 22:10, M3: #0462 xong 22:30"
+- Bột giặt còn 3.8kg ✅, nước xả còn 2.4 lít ✅
+- Đếm tiền: 850.000đ + cọc 570.000đ = 1.420.000đ doanh thu ca ✅

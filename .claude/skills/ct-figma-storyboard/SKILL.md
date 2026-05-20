@@ -7,6 +7,13 @@ effort: medium
 
 # Sơ Đồ Quy Trình Vận Hành
 
+## Input
+
+```
+QUY TRÌNH CẦN VẼ: [Nhận đồ / Xử lý sự cố / Bàn giao ca / Giao đồ / Khác]
+MỨC ĐỘ CHI TIẾT: [Tổng quan / Chi tiết từng bước / Có điểm quyết định]
+```
+
 ## Quy trình nhận đồ
 
 ```
@@ -74,3 +81,33 @@ Thu tiền còn lại
     ↓
 Ghi hoàn thành đơn
 ```
+
+## Ví dụ
+
+**Yêu cầu**: Vẽ quy trình xử lý đơn giặt hấp (sơ mi, vest công sở).
+
+**Output**:
+
+```
+Nhận đơn giặt hấp
+    ↓
+Kiểm tra chất liệu (cotton / pha / tổng hợp)
+    ↓
+Giặt máy nhẹ 30°C, chu kỳ nhẹ
+    ↓
+Vắt nhẹ (không vắt mạnh — tránh nhàu)
+    ↓
+Phơi hoặc sấy nhiệt thấp 15 phút (bán khô)
+    ↓
+Hấp phẳng bằng bàn là hơi
+    ↓
+Còn nhàu/vết? → CÓ → Hấp lại khu vực đó
+    ↓ KHÔNG
+Treo đứng hoặc gấp phẳng + đóng túi trong suốt
+    ↓
+Dán nhãn mã đơn bên ngoài
+    ↓
+HOÀN THÀNH — chờ khách lấy
+```
+
+Thời gian chuẩn: 2–3 tiếng cho đơn 5–7 món.

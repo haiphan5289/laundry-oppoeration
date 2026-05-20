@@ -58,3 +58,26 @@ effort: medium
 - Không để máy chạy dưới 60% tải (lãng phí điện + nước)
 - Gom đơn nhỏ cùng loại vào một mẻ giặt
 - Sắp xếp thứ tự mẻ: đồ thường → đồ đặc biệt → chăn mền
+
+## Ví dụ
+
+**Tình huống 1 — Xử lý vết dầu mỡ trên áo sơ mi trắng**:
+
+Khách mang áo sơ mi trắng có vết dầu ăn lớn ở ngực phải.
+
+1. Rắc bột giặt khô trực tiếp lên vết, để 10 phút
+2. Chải nhẹ bằng bàn chải mềm từ ngoài vào trong (không chải mạnh tránh lan vết)
+3. Giặt máy 40°C chương trình cotton, tăng 30% lượng bột giặt
+4. Sau giặt kiểm tra — nếu còn vết mờ: ngâm thêm 15 phút với nước tẩy pha loãng rồi giặt lại chu kỳ ngắn
+5. Không sấy cho đến khi xác nhận vết đã sạch hoàn toàn (nhiệt làm vết cứng lại vĩnh viễn)
+
+**Tình huống 2 — Tối ưu công suất ca chiều thứ 7 (cao điểm 35 đơn)**:
+
+Bố trí chạy song song:
+- Máy 1+2: 14 đơn cotton màu tối gom lại → mẻ 1 lúc 14:00, mẻ 2 lúc 15:30
+- Máy 3: 8 đơn áo trắng → chạy 14:05
+- Máy 4: 10 đơn cotton màu sáng → chạy 14:10
+
+Sấy luân phiên ngay khi mẻ giặt xong — không để đồ ướt trong máy quá 30 phút.
+
+**Kết quả**: 35 đơn hoàn thành trong 5 tiếng, không delay, máy chạy liên tục ≥ 85% công suất ca.
